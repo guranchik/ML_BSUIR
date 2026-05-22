@@ -1,0 +1,13 @@
+pandas
+numpy
+pydantic
+pydantic-settings
+scikit-learn
+scipy
+statsmodels
+pyarrow
+openpyxl
+flask
+matplotlib
+seaborn
+reportlab

@@ -1,0 +1,139 @@
+{
+  "method": "linear",
+  "method_name": "Множественная линейная регрессия",
+  "target_variable": "salary",
+  "feature_columns": [
+    "age",
+    "experience"
+  ],
+  "n_features": 2,
+  "n_samples": 30,
+  "train_samples": 24,
+  "test_samples": 6,
+  "model_info": {
+    "model_type": "linear",
+    "features": [
+      "age",
+      "experience"
+    ]
+  },
+  "coefficients": {
+    "age": -2050.3703331409856,
+    "experience": 48065.887554139124
+  },
+  "intercept": 179169.16666666666,
+  "feature_importance": [
+    {
+      "feature": "experience",
+      "importance": 48065.887554139124
+    },
+    {
+      "feature": "age",
+      "importance": 2050.3703331409856
+    }
+  ],
+  "metrics": {
+    "train_r2": 0.9767349543004008,
+    "test_r2": 0.9274522897148257,
+    "train_rmse": 7104.131696581058,
+    "test_rmse": 8359.406377090434,
+    "train_mae": 5292.639222319743,
+    "test_mae": 5411.622611873885,
+    "cv_mean_r2": 0.9583791895961911,
+    "cv_std_r2": 0.01760819677365374
+  },
+  "diagnostics": {
+    "normality": {
+      "test": "Shapiro-Wilk",
+      "statistic": 0.9424950116415155,
+      "p_value": 0.18536750880510983,
+      "is_normal": true,
+      "interpretation": "Нормальные"
+    },
+    "homoscedasticity": {
+      "correlation_with_fitted": 0.02676074301693851,
+      "p_value": 0.9012174683382412,
+      "is_homoscedastic": true,
+      "interpretation": "Гомоскедастичность"
+    },
+    "autocorrelation": {
+      "durbin_watson": 1.5494888357416088,
+      "has_autocorrelation": false,
+      "interpretation": "Нет автокорреляции"
+    },
+    "multicollinearity": {
+      "vif_values": [
+        {
+          "feature": "age",
+          "vif": 70.85243809037541
+        },
+        {
+          "feature": "experience",
+          "vif": 70.85243809037541
+        }
+      ],
+      "max_vif": 70.85243809037541,
+      "has_multicollinearity": true,
+      "severity": "критическая"
+    },
+    "influential_points": {
+      "influential_count": 4,
+      "influential_percentage": 16.666666666666664,
+      "max_cooks_distance": 0.49702596024493234
+    },
+    "overall_assessment": {
+      "quality": "requires_attention",
+      "issues": [
+        "multicollinearity"
+      ]
+    }
+  },
+  "predictions": {
+    "train": [
+      258251.41590895696,
+      232975.14020889066,
+      178098.236549678,
+      107507.39030972564,
+      127545.68514954539,
+      187660.56966900462,
+      132555.25885950032,
+      167393.86767889326,
+      157374.72025898338,
+      228193.97364922735,
+      107278.98315943402,
+      117526.53772963551,
+      232746.73305859906,
+      133012.07316008356,
+      217946.41907902586,
+      237756.30676855397,
+      192441.73622866793,
+      258023.00875866535,
+      202460.88364857782,
+      147812.38713965676,
+      157603.127409275,
+      172403.44138884818,
+      197451.30993862287,
+      148040.79428994836
+    ],
+    "test": [
+      242765.88047850892,
+      177413.01509880312,
+      227965.56649893572,
+      187432.162518713,
+      142345.99912911857,
+      157831.53455956661
+    ]
+  },
+  "parameters": {
+    "target_column": "salary",
+    "feature_columns": [
+      "age",
+      "experience"
+    ],
+    "method": "linear",
+    "test_size": 0.2,
+    "cv_folds": 3
+  },
+  "dataset_id": "regression_15x15",
+  "interpretation": "Регрессионный анализ: Множественная линейная регрессия\nЦелевая переменная: salary\nКоличество признаков: 2\nR² на тестовой выборке: 0.927 (отличное качество)\nRMSE на тестовой выборке: 8359.406\n\nНаиболее важные признаки:\n  • experience: 48065.888\n  • age: 2050.370"
+}

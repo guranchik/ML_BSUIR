@@ -1,0 +1,234 @@
+{
+  "method": "linear",
+  "method_name": "Множественная линейная регрессия",
+  "target_variable": "salary",
+  "feature_columns": [
+    "age",
+    "experience",
+    "education_years",
+    "hours_per_week",
+    "projects",
+    "certificates",
+    "english_level",
+    "remote_days",
+    "overtime_hours"
+  ],
+  "n_features": 9,
+  "n_samples": 40,
+  "train_samples": 32,
+  "test_samples": 8,
+  "model_info": {
+    "model_type": "linear",
+    "features": [
+      "age",
+      "experience",
+      "education_years",
+      "hours_per_week",
+      "projects",
+      "certificates",
+      "english_level",
+      "remote_days",
+      "overtime_hours"
+    ]
+  },
+  "coefficients": {
+    "age": 3811.7466645740637,
+    "experience": 18135.660169913233,
+    "education_years": 2372.8951304982716,
+    "hours_per_week": -87.30457476263001,
+    "projects": 1444.515857237391,
+    "certificates": 1730.7634172600292,
+    "english_level": 3059.596110571712,
+    "remote_days": 1444.5158572373896,
+    "overtime_hours": 12.06143972847105
+  },
+  "intercept": 115450.125,
+  "feature_importance": [
+    {
+      "feature": "experience",
+      "importance": 18135.660169913233
+    },
+    {
+      "feature": "age",
+      "importance": 3811.7466645740637
+    },
+    {
+      "feature": "english_level",
+      "importance": 3059.596110571712
+    },
+    {
+      "feature": "education_years",
+      "importance": 2372.8951304982716
+    },
+    {
+      "feature": "certificates",
+      "importance": 1730.7634172600292
+    },
+    {
+      "feature": "projects",
+      "importance": 1444.515857237391
+    },
+    {
+      "feature": "remote_days",
+      "importance": 1444.5158572373896
+    },
+    {
+      "feature": "hours_per_week",
+      "importance": 87.30457476263001
+    },
+    {
+      "feature": "overtime_hours",
+      "importance": 12.06143972847105
+    }
+  ],
+  "metrics": {
+    "train_r2": 0.9959303724681644,
+    "test_r2": 0.9908507380186138,
+    "train_rmse": 1530.4169335941579,
+    "test_rmse": 1994.481807405634,
+    "train_mae": 1294.8411113562438,
+    "test_mae": 1655.7956953028279,
+    "cv_mean_r2": 0.9869673292629004,
+    "cv_std_r2": 0.0017880807383482543
+  },
+  "diagnostics": {
+    "normality": {
+      "test": "Shapiro-Wilk",
+      "statistic": 0.9560240191041193,
+      "p_value": 0.21317230153154637,
+      "is_normal": true,
+      "interpretation": "Нормальные"
+    },
+    "homoscedasticity": {
+      "correlation_with_fitted": 0.3592382615950031,
+      "p_value": 0.04345822445480401,
+      "is_homoscedastic": false,
+      "interpretation": "Гетероскедастичность"
+    },
+    "autocorrelation": {
+      "durbin_watson": 2.159830231145511,
+      "has_autocorrelation": false,
+      "interpretation": "Нет автокорреляции"
+    },
+    "multicollinearity": {
+      "vif_values": [
+        {
+          "feature": "age",
+          "vif": 31.03890309606538
+        },
+        {
+          "feature": "experience",
+          "vif": 31.58799570746599
+        },
+        {
+          "feature": "education_years",
+          "vif": 1.0516529068174554
+        },
+        {
+          "feature": "hours_per_week",
+          "vif": 1.326554571827834
+        },
+        {
+          "feature": "projects",
+          "vif": Infinity
+        },
+        {
+          "feature": "certificates",
+          "vif": 1.2775061614462544
+        },
+        {
+          "feature": "english_level",
+          "vif": 1.3496208086873227
+        },
+        {
+          "feature": "remote_days",
+          "vif": Infinity
+        },
+        {
+          "feature": "overtime_hours",
+          "vif": 1.1398768319989987
+        }
+      ],
+      "max_vif": Infinity,
+      "has_multicollinearity": true,
+      "severity": "критическая"
+    },
+    "influential_points": {
+      "influential_count": 2,
+      "influential_percentage": 6.25,
+      "max_cooks_distance": 0.4030489952814485
+    },
+    "overall_assessment": {
+      "quality": "requires_attention",
+      "issues": [
+        "homoscedasticity",
+        "multicollinearity"
+      ]
+    }
+  },
+  "predictions": {
+    "train": [
+      145012.94180618343,
+      96326.17838423331,
+      74827.76523855668,
+      121731.68654948947,
+      126799.26485822564,
+      105620.43980648434,
+      121199.96581141585,
+      106210.74143446604,
+      146380.16461678888,
+      87782.57310280653,
+      75791.067763737,
+      114710.87852751768,
+      97318.33762535002,
+      122527.0064801391,
+      81585.8911058445,
+      116133.03624605096,
+      155425.4889404789,
+      94523.88353175862,
+      85800.22459678359,
+      110687.36937184921,
+      97878.52841283967,
+      114150.68774002802,
+      166665.56270885092,
+      112431.05117010594,
+      103460.08471438423,
+      163270.08694251638,
+      138315.09956560648,
+      139863.71294020198,
+      109738.3193371716,
+      137546.7913515476,
+      100571.26024577403,
+      124117.90907281336
+    ],
+    "test": [
+      152802.05804221408,
+      137308.1246437814,
+      127273.06070915182,
+      83957.0988590554,
+      103292.79817306853,
+      124478.60661556042,
+      130548.41546680346,
+      101990.03398639444
+    ]
+  },
+  "parameters": {
+    "target_column": "salary",
+    "feature_columns": [
+      "age",
+      "experience",
+      "education_years",
+      "hours_per_week",
+      "projects",
+      "certificates",
+      "english_level",
+      "remote_days",
+      "overtime_hours"
+    ],
+    "method": "linear",
+    "test_size": 0.2,
+    "cv_folds": 3
+  },
+  "dataset_id": "regression_all_methods_15x15",
+  "interpretation": "Регрессионный анализ: Множественная линейная регрессия\nЦелевая переменная: salary\nКоличество признаков: 9\nR² на тестовой выборке: 0.991 (отличное качество)\nRMSE на тестовой выборке: 1994.482\n\nНаиболее важные признаки:\n  • experience: 18135.660\n  • age: 3811.747\n  • english_level: 3059.596"
+}
